@@ -1,8 +1,8 @@
 # Welcome to the ExpandedContent wiki!
 
-While the README is fine for getting a quick idea of what is in the mod, it does not mention things like is I have had to make any changes to make the new content work in a CRPG, or if the content is not based off of Paizo source books.
+While the README is fine for getting a quick idea of what is in the mod, it does not mention things like if I have had to make any changes to make the new content work in a CRPG, or if the content is not based off of Paizo source books.
 
-Each item added may have a * or ** after it; if it has neither then there is either no or very little changes from the items version in the tabletop game.
+Each item added may have a * or ** after it; if it has neither then there are either no or very little changes from the items version in the tabletop game.
  
 An * means I have had to make a noticeable change, normally because without it the item would be so weak that no-one would use it (like anything involving Drakes), or due to limits with how the game is programmed.
 
