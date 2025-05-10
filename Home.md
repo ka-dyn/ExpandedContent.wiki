@@ -4,7 +4,7 @@ While the README is fine for getting a quick idea of what is in the mod, it does
 
 Each item added may have a * or ** after it; if it has neither then there are either no or very little changes from the items version in the tabletop game.
  
-An * means I have had to make a noticeable change, normally because without it the item would be so weak that no-one would use it (like anything involving Drakes), or due to limits with how the game is programmed.
+An * means I have had to make a notable change/rework, normally because without it the item would be so weak that no-one would use it (like anything involving Drakes), or due to limits with how the game is programmed.
 
 An ** means the item is not based on Paizo sourcebooks, meaning it could be from a 3rd party like Flaming Crab Games, or just from myself. 
 
