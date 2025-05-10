@@ -15,3 +15,13 @@ Copied 1 to 1 from tabletop
 Level 1 - Spellbook - The spellbook does work as intended with you being unable to cast 1st level spells until level 5, however you can add spells to your book from level 1.\
 Level 2 - Lore of Acavna and Amaznen - The +2 bonus on Knowledge checks is given as a flat bonus
 
+## Clutch Thief - Rogue **
+I will go into more detail on the Companions page, but in short; when Paizo released the Drake Companion archetypes they were so weak and poorly reviewed that they never made a arcane caster or a sneaky one, this archetype and the later Draconic Scholar are my attempt to fix this for people who want pet drakes.
+
+## [Divine Scourge](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Cleric%20Divine%20Scourge)
+Had to change some of the hexes to ones that work in a CRPG\
+Base selection - Cackle, Evil Eye, Misfortune, Slumber, Vulnerability\
+Major Hex selection - Agony, Delicious Fright, Hoarfrost, Restless Slumber
+
+##[Draconic Druid](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Druid%20Draconic%20Druid)
+Copied 1 to 1 from tabletop, although Drake Companions have been buffed
