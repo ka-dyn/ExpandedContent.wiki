@@ -100,3 +100,8 @@ The end result was a Monk that uses Kinetic Burn to punch people is different wa
 
 ## [Wyrm Singer](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Skald%20Wyrm%20Singer) - Skald
 Copied 1 to 1 from tabletop.
+
+# Classes
+
+## [Stargazer](https://www.aonprd.com/PrestigeClassesDisplay.aspx?ItemName=Stargazer)
+Had to make some small tweaks to some of the less CRPG Sidereal Arcana. Channeling scales with the class even without The Mother Arcana due to game limitations.
