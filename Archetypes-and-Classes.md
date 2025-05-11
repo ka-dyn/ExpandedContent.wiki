@@ -85,8 +85,18 @@ Copied 1 to 1 from tabletop. Made by the much more talented than me modder Alter
 ## [Temple Champion](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Paladin%20Temple%20Champion) - Paladin **
 This is the oldest archetype I made that is still in the mod, and it is one that is completely awful in tabletop. So instead I made my friends version that is more of a Swiss army knife of a paladin with access to domains and blessings. This would be disabled along with the other older content, but enough people found it fun so it gets to stay. 
 
-##[Treesinger](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Druid%20Treesinger) - Druid
+## [Treesinger](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Druid%20Treesinger) - Druid
 No longer locked to being an Elf only archetype. Check the Companions page for info on the pet plants.
 
 ## [Urban Druid](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Druid%20Urban%20Druid) - Druid
+Copied 1 to 1 from tabletop.
+
+## [Warhound](https://www.d20pfsrd.com/classes/hybrid-classes/slayer/archetypes/rogue-genius-games-slayer-archetypes/warhound/) - Slayer **
+Simple archetype from Rogue Genius Games that needed to be nerfed before adding. Now gives up 3 talents and pushes Study Target back one step.
+
+## [Water Dancer](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Monk%20Water%20Dancer) - Monk **
+This is a archetype for "Monk", a class we do not have in-game, we have "Unchained Monk". As a result to make the archetype work I needed to make a replacement for the Monk Styles.\
+The end result was a Monk that uses Kinetic Burn to punch people is different ways, but this would definitely be considered a full rework.
+
+## [Wyrm Singer](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Skald%20Wyrm%20Singer) - Skald
 Copied 1 to 1 from tabletop.
