@@ -41,7 +41,7 @@ Gave them a free Teamwork feat as they give up so many features for the new moun
 ## [Drake Warden](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Ranger%20Drake%20Warden) - Ranger *
 Slightly reduced the amount of features given in exchange for the drake as it was ridiculous.
 
-## [Faithful Paragon](https://www.d20pfsrd.com/classes/hybrid-classes/warpriest/archetypes/flaming-crab-games-warpriest-archetypes/faithful-paragon/) - Paladin **
+## [Faithful Paragon](https://www.d20pfsrd.com/classes/hybrid-classes/warpriest/archetypes/flaming-crab-games-warpriest-archetypes/faithful-paragon/) - Warpriest **
 A defensive archetype made by Flaming Crab Games.
 
 ## [Lion Shaman](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Druid%20Lion%20Shaman) - Druid
@@ -67,3 +67,26 @@ Copied 1 to 1 from tabletop.
 ## [Silver Champion](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Paladin%20Silver%20Champion) - Paladin *
 Slightly reduced the amount of features given in exchange for the drake as it was ridiculous. No longer lose spellbook but do get less casts per day.
 
+## [Skulking Hunter](https://www.d20pfsrd.com/classes/hybrid-classes/hunter/archetypes/everyman-gaming-llc-hunter-archetypes/skulking-hunter-hunter/) - Hunter **
+A hunter archetype from Everyman Gaming that trades their spell-list for a sneakier one.
+
+## [Soldier of Gaia](https://www.d20pfsrd.com/classes/hybrid-classes/warpriest/archetypes/flaming-crab-games-warpriest-archetypes/soldier-of-gaia/) - Warpriest **
+Another archetype from Flaming Crab Games, it's basically warpriest but druid instead of cleric.
+
+## [Spear Fighter](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Fighter%20Spear%20Fighter) - Fighter
+Copied 1 to 1 from tabletop.
+
+## [Storm Druid](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Druid%20Storm%20Druid) - Druid
+Weather effects are simplified as they are not really present in game.
+
+## [Sworn of the Eldest](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Inquisitor%20Sworn%20of%20the%20Eldest) - Inquisitor
+Copied 1 to 1 from tabletop. Made by the much more talented than me modder AlterAsc, please check out [their mod MicroscopicContentExpansion](https://github.com/alterasc/MicroscopicContentExpansion).
+
+## [Temple Champion](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Paladin%20Temple%20Champion) - Paladin **
+This is the oldest archetype I made that is still in the mod, and it is one that is completely awful in tabletop. So instead I made my friends version that is more of a Swiss army knife of a paladin with access to domains and blessings. This would be disabled along with the other older content, but enough people found it fun so it gets to stay. 
+
+##[Treesinger](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Druid%20Treesinger) - Druid
+No longer locked to being an Elf only archetype. Check the Companions page for info on the pet plants.
+
+## [Urban Druid](https://www.aonprd.com/ArchetypeDisplay.aspx?FixedName=Druid%20Urban%20Druid) - Druid
+Copied 1 to 1 from tabletop.
