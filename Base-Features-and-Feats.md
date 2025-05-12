@@ -1,5 +1,5 @@
 # Features
-# [Aid Another](https://aonprd.com/Rules.aspx?ID=186)
+## [Aid Another](https://aonprd.com/Rules.aspx?ID=186)
 Copied 1 to 1 from tabletop. It targeting enemies might seem odd, but it was the best way to make it work
 
 # Feats
