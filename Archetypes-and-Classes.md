@@ -105,3 +105,9 @@ Copied 1 to 1 from tabletop.
 
 ## [Stargazer](https://www.aonprd.com/PrestigeClassesDisplay.aspx?ItemName=Stargazer)
 Had to make some small tweaks to some of the less CRPG Sidereal Arcana. Channeling scales with the class even without The Mother Arcana due to game limitations.
+
+## Oathbreaker ** - Disabled by default
+Non-Alignment locked class based off the Vindictive Bastard fallen Paladin class.
+
+## Dreadknight ** - Disabled by default
+Based off the Antipaladin alternative class, but without alignment locked smites.
