@@ -1,136 +1,136 @@
 I have only added Subdomains if I could add the domain powers it adds, so the only changes are the spells, which I have tried to match in theme as best as possible.
 
-### [Agathion]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Agathion](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Good)
+1 - Divine Favor\
+2 - Communal Protection from Evil\
+3 - Prayer\
+4 - Forced Repentance\
+5 - Burst of Glory\
+6 - Summon Monster VI\
+7 - Holy Word\
+8 - Holy Aura\
+9 - Summon Monster IX
 
-### [Arcane]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Arcane](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Magic)
+1 - Magic Missile\
+2 - Resist Energy\
+3 - Dispel Magic\
+4 - Arcane Concordance\
+5 - Spell Resistance\
+6 - Greater Dispel Magic\
+7 - Power Word Blind\
+8 - Protection from Spells\
+9 - Clashing Rocks
 
-### [Archon - Good]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Archon - Good](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Good)
+1 - Divine Favor\
+2 - Communal Protection from Evil\
+3 - Prayer\
+4 - Holy Smite\
+5 - Burst of Glory\
+6 - Summon Monster VI\
+7 - Holy Word\
+8 - Holy Aura\
+9 - Summon Monster IX
 
-### [Archon - Law]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Archon - Law](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Law)
+1 - Divine Favor\
+2 - Communal Protection from Chaos\
+3 - Prayer\
+4 - Holy Smite\
+5 - Dominate Person\
+6 - Blade Barrier\
+7 - Dictum\
+8 - Shield of Law\
+9 - Dominate Monster
 
-### [Ash]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Ash](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Fire)
+1 - Burning Hands\
+2 - Scorching Ray\
+3 - Fireball\
+4 - Controlled Fireball\
+5 - Flame Strike\
+6 - Summon Huge Fire Elemental\
+7 - Disintegrate\
+8 - Summon Elder Fire Elemental\
+9 - Fiery Body
 
-### [Blood]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Blood](https://www.aonprd.com/DomainDisplay.aspx?ItemName=War)
+1 - Magic Weapon\
+2 - Aid\
+3 - Vampiric Touch\
+4 - Divine Power\
+5 - Vinetrap\
+6 - Blade Barrier\
+7 - Inflict Serious Wounds\
+8 - Power Word Stun\
+9 - Power Word Kill
 
-### [Caves]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Caves](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Earth)
+1 - Stone Fist\
+2 - Create Pit\
+3 - Spiked Pit\
+4 - Spike Stones\
+5 - Acidic Spray\
+6 - Hungry Pit\
+7 - Elemental Body IV (Earth)\
+8 - Iron Body\
+9 - Elemental Swarm (Earth)
 
-### [Curse]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Curse](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Luck)
+1 - Bane\
+2 - Aid\
+3 - Bestow Curse\
+4 - Communal Protection form Energy\
+5 - Break Enchantment\
+6 - Eyebite\
+7 - Greater Restoration\
+8 - Moment of Prescience\
+9 - Mass Heal
 
-### [Defense]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Defense](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Protection)
+1 - Shield\
+2 - Barkskin\
+3 - Protection from Energy\
+4 - Communal Protection from Energy\
+5 - Spell Resistance\
+6 - Communal Stoneskin\
+7 - Particulate Form\
+8 - Protection from Spells\
+9 - Seamantle
 
-### [Demon - Chaos]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Demon - Chaos](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Chaos)
+1 - Doom\
+2 - Communal Protection from Law\
+3 - Rage\
+4 - Freedom of Movement\
+5 - Acidic Spray\
+6 - Summon Monster VI\
+7 - Word of Chaos\
+8 - Cloak of Chaos\
+9 - Summon Monster IX
 
-### [Demon - Evil]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Demon - Evil](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Evil)
+1 - Doom\
+2 - Boneshaker\
+3 - Rage\
+4 - Unholy Blight\
+5 - Slay Living\
+6 - Summon Monster VI\
+7 - Blasphemy\
+8 - Unholy Aura\
+9 - Summon Monster IX
 
-### [Divine]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Divine](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Magic)
+1 - Color Spray\
+2 - Bless\
+3 - Dispel Magic\
+4 - Communal Protection from Energy\
+5 - Cleanse\
+6 - Greater Dispel Magic\
+7 - Resurrection\
+8 - Protection from Spells\
+9 - Heroic Invocation
 
 ### [Dragon]()
 1 - \
@@ -143,16 +143,16 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 8 - \
 9 - 
 
-### [Duels]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Duels](https://www.aonprd.com/DomainDisplay.aspx?ItemName=War)
+1 - Magic Weapon\
+2 - Grace\
+3 - Magical Vestment\
+4 - Divine Power\
+5 - Dance of a Hundred Cuts\
+6 - Blade Barrier\
+7 - Power Word Blind\
+8 - Dance of a Thousand Cuts\
+9 - Power Word Kill
 
 ### [Ferocity]()
 1 - \
@@ -176,16 +176,16 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 8 - \
 9 - 
 
-### [Fur]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Fur](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Animal)
+1 - Magic Fang\
+2 - Hold Animal\
+3 - Beast Shape I\
+4 - Summon Nature's Ally IV\
+5 - Beast Shape III\
+6 - Summon Nature's Ally VI\
+7 - Summon Nature's Ally VII\
+8 - Summon Nature's Ally VIII\
+9 - Summon Nature's Ally IX
 
 ### [Growth]()
 1 - \
@@ -220,38 +220,38 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 8 - \
 9 - 
 
-### [Insect]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Insect](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Animal)
+1 - Magic Fang\
+2 - Hold Animal\
+3 - Vermin Shape I\
+4 - Vermin Shape II\
+5 - Cape of Wasps\
+6 - Plague Storm\
+7 - Summon Nature's Ally VII\
+8 - Summon Nature's Ally VIII\
+9 - Shapechange
 
-### [Lightning]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Lightning](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Air)
+1 - Shocking Grasp\
+2 - Protection from Arrows\
+3 - Lightning Bolt\
+4 - Shout\
+5 - Cloudkill\
+6 - Chain Lightning\
+7 - Elemental Body IV (Air)\
+8 - Greater Shout\
+9 - Elemental Swarm (Air)
 
-### [Loyalty]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Loyalty](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Law)
+1 - Remove Fear\
+2 - Communal Protection from Chaos\
+3 - Prayer\
+4 - Communal Protection from Energy\
+5 - Greater Command\
+6 - Blade Barrier\
+7 - Dictum\
+8 - Shield of Law\
+9 - Dominate Monster
 
 ### [Lust]()
 1 - \
@@ -341,16 +341,16 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 8 - \
 9 - 
 
-### [Smoke]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Smoke](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Fire)
+1 - Burning Hands\
+2 - Glitterdust\
+3 - Stinking Cloud\
+4 - Controlled Fireball\
+5 - Flame Strike\
+6 - Summon Huge Fire Elemental\
+7 - Elemental Body Fire\
+8 - Summon Elder Fire Elemental\
+9 - Fiery Body
 
 ### [Stars]()
 1 - \
@@ -385,24 +385,24 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 8 - \
 9 - 
 
-### [Whimsy]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Whimsy](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Chaos)
+1 - Hideous Laughter\
+2 - Communal Protection from Law\
+3 - Dispel Magic\
+4 - Confusion\
+5 - Acidic Spray\
+6 - Cloak of Dreams\
+7 - Word of Chaos\
+8 - Cloak of Chaos\
+9 - Summon Monster IX
 
-### [Wind]()
-1 - \
-2 - \
-3 - \
-4 - \
-5 - \
-6 - \
-7 - \
-8 - \
-9 - 
+### [Wind](https://www.aonprd.com/DomainDisplay.aspx?ItemName=Air)
+1 - Ear Piercing Scream\
+2 - Protection from Arrows\
+3 - Lightning Bolt\
+4 - Shout\
+5 - Cloudkill\
+6 - Sirocco\
+7 - Elemental Body IV (Air)\
+8 - Greater Shout\
+9 - Winds of Vengeance
