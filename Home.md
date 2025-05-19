@@ -15,8 +15,8 @@ This may take me a while to do, so not all info will be here straight away.
 - [Archetypes and Classes](https://github.com/ka-dyn/ExpandedContent/wiki/Archetypes-and-Classes)
 - [Base Features and Feats](https://github.com/ka-dyn/ExpandedContent/wiki/Base-Features-and-Feats)
 - [Companions (Animal, Plant, and Drake)](https://github.com/ka-dyn/ExpandedContent/wiki/Companions)
-- Deities
-- Spells
+- [Deities](https://github.com/ka-dyn/ExpandedContent/wiki/Deities)
+- [Spells](https://github.com/ka-dyn/ExpandedContent/wiki/Spells)
 - Domains, Subdomains
 - Oracle Mysteries and Curses
 - Shaman Spirits and Hexes
