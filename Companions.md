@@ -23,3 +23,36 @@ Both the stat-block and the level progression are untouched.
 Instead of choosing an element for the drakes subtype, you choose what type of dragon they are descended from (the 10 colors and Umbral), and this selects your breath attack and elemental resistances.
 They are able to equip some items like rings and belts, as this is the only way they can keep up with base game animal companions.
 The Drake power list is completely reworked, and there is a Mythic Ability called Mythic Drake that grants your companion abilities based on what powers you have selected.
+<details>
+  <summary>Drake Powers</summary>
+
+  ```
+  Drake powers where so bad in tabletop that you needed to use 3 of them just to mount your drake, so here is a simplified version
+
+Elemental Breath Weapon - 4d6 15-foot breath weapon matching your element, can be used twice a day.
+
+Greater Elemental Breath Weapon - 8d6 30-foot breath weapon matching your element, can be used 5 times a day, allows weaker breath attack to be used without resources but with a cooldown.
+
+Draken Claws - Gain Claw attacks that grow in size with your drake.
+
+Drake Intellect - The drake’s Intelligence score increases by 4.
+
+Drake Keen Mind - The drake’s Intelligence, Wisdom, and Charisma scores each increase by 2. A drake must have the intellect drake power to select keen mind.
+
+Drake Agility - The drakes's movement speed increases by an additional 15 feet.
+
+Greater Drake Agility - The drakes's movement speed increases by an additional 15 feet.
+
+Draken Scales - The drake gains elemental resistances based on its subtype, along with minor resistance to elemental damage from non-opposing elements.
+
+Mounted Combat Training - The drake allows its owner to ride it, however the drake cannot support a rider until it is a medium size (without the use of spells).
+
+  ```
+</details>
+<details>
+  <summary>Mythic Drake Info</summary>
+
+  ```
+  long console output here
+  ```
+</details>
