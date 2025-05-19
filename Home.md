@@ -17,7 +17,7 @@ This may take me a while to do, so not all info will be here straight away.
 - [Companions (Animal, Plant, and Drake)](https://github.com/ka-dyn/ExpandedContent/wiki/Companions)
 - [Deities](https://github.com/ka-dyn/ExpandedContent/wiki/Deities)
 - [Spells](https://github.com/ka-dyn/ExpandedContent/wiki/Spells)
-- Domains, Subdomains
+- [Subdomains](https://github.com/ka-dyn/ExpandedContent/wiki/Subdomains)
 - Oracle Mysteries and Curses
 - Shaman Spirits and Hexes
 - Things I have not added enough of to get their own page
