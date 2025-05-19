@@ -9,7 +9,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Arcane]()
 1 - \
@@ -20,7 +20,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Archon - Good]()
 1 - \
@@ -31,7 +31,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Archon - Law]()
 1 - \
@@ -42,7 +42,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Ash]()
 1 - \
@@ -53,7 +53,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Blood]()
 1 - \
@@ -64,7 +64,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Caves]()
 1 - \
@@ -75,7 +75,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Curse]()
 1 - \
@@ -86,9 +86,9 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
-### [Defence]()
+### [Defense]()
 1 - \
 2 - \
 3 - \
@@ -97,7 +97,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Demon - Chaos]()
 1 - \
@@ -108,7 +108,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Demon - Evil]()
 1 - \
@@ -119,7 +119,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Divine]()
 1 - \
@@ -130,7 +130,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Dragon]()
 1 - \
@@ -141,7 +141,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Duels]()
 1 - \
@@ -152,7 +152,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Ferocity]()
 1 - \
@@ -163,7 +163,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Fist]()
 1 - \
@@ -174,7 +174,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Fur]()
 1 - \
@@ -185,7 +185,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Growth]()
 1 - \
@@ -196,7 +196,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Heroism]()
 1 - \
@@ -207,7 +207,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Insanity]()
 1 - \
@@ -218,7 +218,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Insect]()
 1 - \
@@ -229,7 +229,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Lightning]()
 1 - \
@@ -240,7 +240,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Loyalty]()
 1 - \
@@ -251,7 +251,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Lust]()
 1 - \
@@ -262,7 +262,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Psychopomp - Death]()
 1 - \
@@ -273,7 +273,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Psychopomp - Repose]()
 1 - \
@@ -284,7 +284,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Rage]()
 1 - \
@@ -295,7 +295,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Restoration]()
 1 - \
@@ -306,7 +306,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Revelation]()
 1 - \
@@ -317,7 +317,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Revolution]()
 1 - \
@@ -328,7 +328,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Rivers]()
 1 - \
@@ -339,7 +339,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Smoke]()
 1 - \
@@ -350,7 +350,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Stars]()
 1 - \
@@ -361,7 +361,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Storm]()
 1 - \
@@ -372,7 +372,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Thievery]()
 1 - \
@@ -383,7 +383,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Whimsy]()
 1 - \
@@ -394,7 +394,7 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
 
 ### [Wind]()
 1 - \
@@ -405,4 +405,4 @@ I have only added Subdomains if I could add the domain powers it adds, so the on
 6 - \
 7 - \
 8 - \
-9 - \
+9 - 
