@@ -1,0 +1,4 @@
+I'm not going to list the deities added by this mod as I think I have added almost every single 1e deity Paizo cared enough about to make art for the icons.
+There are a few I have not added yet though, due to no-one asking for them in the years I've been modding, but if you want to play as a follower of one then feel free to make a request in the Issues tab.
+
+I do not have any story reactivity for any of the added deity options, it would be easy to add, but impossible to test in a way I would feel comfortable releasing. I might add some equipment for follower of different faiths at some point though.
