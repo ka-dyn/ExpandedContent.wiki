@@ -53,6 +53,8 @@ Mounted Combat Training - The drake allows its owner to ride it, however the dra
   <summary>Mythic Drake Info</summary>
 
   ```
-  long console output here
+  If your drake has a greater breath weapon it gains access to the mythic variant, dealing {g|Encyclopedia:Dice}1d6{/g} damage per class level. It also deals no damage to allies. 
+If your drake has the draken claws ability it gains 2 natural wing attacks and the Multiattack feat.
+If your drake has the keen mind ability it gains a Charisma bonus equal to its level minus 5, along with a limited spellbook. Spells granted this way are spontaneously cast and scale using Charisma. Spells granted are dependent on which type of dragon the drake is descended from.
   ```
 </details>
